@@ -1,16 +1,4 @@
 groupId,instrument,exchange,ltp,opening_at,trading_date,high_pc,low_pc,volume_pc,open_intrest
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@7b997e57,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,3580.7500,3600.0000,2026-12-18,3600.0000,3527.1000,3076.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@189d022a,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,3555.5000,3507.9000,2026-12-18,3555.5000,3489.8500,16056.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@6db31301,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,76.6600,77.5000,2026-12-18,78.7100,76.6000,668515.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@6a7882f3,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,496.2000,494.1500,2026-12-18,500.4000,493.5000,43477.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@298ee0a,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,234.0000,239.8000,2026-12-18,246.9500,233.1000,18839.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@141b61b7,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,76.2500,76.1400,2026-12-18,77.1600,76.1400,181653.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@1036ee5b,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,1245.7500,1247.8500,2026-12-18,1261.0500,1239.3500,542014.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@3dc69868,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@35c7455e,257.1000,254.0000,2026-12-18,257.1000,252.1000,13092772.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@141e4617,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@d633cba,1.1000,1.1000,2026-12-18,1.1200,1.0900,261688.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@12f0d2a0,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@35c7455e,8.0000,7.9900,2026-12-18,8.0000,7.7000,124552.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@41c5d95e,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@35c7455e,11.7600,11.6500,2026-12-18,11.8500,11.5600,31790863.0000,0.0000
-20261218,com.funmarket.agents.file_monitory_agent.module.stockList.StockListToTrade@2ed01acb,com.funmarket.agents.file_monitory_agent.module.stockExchange.StockExchange@35c7455e,1.4200,1.3700,2026-12-18,1.4700,1.3500,397474.0000,0.0000
 20261218,CEATLTD,BSE,3580.7500,3600.0000,2026-12-18,3600.0000,3527.1000,3076.0000,0.0000
 20261218,DMART,BSE,3555.5000,3507.9000,2026-12-18,3555.5000,3489.8500,16056.0000,0.0000
 20261218,IRFC,BSE,76.6600,77.5000,2026-12-18,78.7100,76.6000,668515.0000,0.0000
