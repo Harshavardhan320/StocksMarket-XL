@@ -125,7 +125,7 @@ jobs:
         }
 
         # Config server: open health endpoint, no login
-        check_service "Config" "https://funmarket-configserver.onrender.com/actuator/health"
+        check_service "Config" "https://fun-stock-market-config-server.onrender.com/actuator/health"
 
         # DB / file-agent: sends the credentials
         check_service "DB" "https://funmarket-radar.duckdns.org/actuator/health" "$AGENT_USER:$AGENT_PASS"
